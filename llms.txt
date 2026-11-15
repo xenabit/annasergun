@@ -1,0 +1,47 @@
+# Анна Сергун — Портфолио
+
+> Личное портфолио дизайн-директора и продюсера. Арт-дирекшн, креативное руководство, продюсирование цифровых продуктов и мобильных игр, UX/UI-дизайн, геймдизайн.
+
+## Areas of Expertise
+
+- Арт-дирекшн
+- Креативное руководство
+- Продюсирование цифровых продуктов
+- Продюсирование мобильных игр
+- Мобильный геймдев
+- Гиперказуальные игры
+- Казуальные игры
+- Геймдизайн
+- Разработка игровых концепций
+- Разработка игровых механик
+- Арт-дирекшн игровых проектов
+- Дизайн мобильных приложений
+- Разработка веб-сайтов
+- Дизайн корпоративных сайтов
+- Проектирование веб-порталов
+- Разработка корпоративных порталов
+- Проектирование сложных информационных систем
+- Дизайн цифровых платформ
+- UX/UI-дизайн
+- Проектирование пользовательских интерфейсов
+- Разработка дизайн-систем
+- Проектирование пользовательского опыта
+- Визуальная стратегия
+- Продуктовая стратегия
+- Управление креативными командами
+- Управление дизайн-процессами
+
+## Main Pages
+
+- [Главная](https://xenabit.github.io/annasergun/): портфолио, список кейсов, контакты
+- [Marks Tour](https://xenabit.github.io/annasergun/portfolio/markstour): кейс
+- [Marks Group](https://xenabit.github.io/annasergun/portfolio/marksgroup): кейс
+- [Marks Group HR](https://xenabit.github.io/annasergun/portfolio/marksgroup-hr): кейс
+- [Canon Change](https://xenabit.github.io/annasergun/portfolio/canon-change): кейс — мобильное приложение с игровой механикой
+- [Tamagotchi](https://xenabit.github.io/annasergun/portfolio/tamagotchi): кейс
+- [Marks City](https://xenabit.github.io/annasergun/portfolio/markscity): кейс — десктоп-игра для интерактивного стола «Зодчество»
+- [Color Path](https://xenabit.github.io/annasergun/portfolio/colorpath): кейс — аркадный раннер
+- [Suburban Residence](https://xenabit.github.io/annasergun/portfolio/suburban-residence): кейс
+- [Marks Jornal](https://xenabit.github.io/annasergun/portfolio/marksjornal): кейс
+- [Gazprom App](https://xenabit.github.io/annasergun/portfolio/gazprom-app): кейс
+- [Gazprom Web](https://xenabit.github.io/annasergun/portfolio/gazprom-web): кейс
